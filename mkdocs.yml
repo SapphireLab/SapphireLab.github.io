@@ -1,0 +1,5 @@
+site_name: SapphireLab
+site_url: https://SapphireLab.github.io
+site_author: StaryLan
+theme:
+  name: material
